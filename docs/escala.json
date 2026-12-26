@@ -1,0 +1,86 @@
+[
+  {
+    "queries": 40,
+    "scanMs": 1.08,
+    "lookupMs": 0.63,
+    "indexKiB": 9,
+    "games": 100,
+    "plies": 997,
+    "parseMs": 46,
+    "mapMs": 64,
+    "nodes": 393,
+    "shown": 359,
+    "filtersMs": 0.68,
+    "processHeapMiB": 27,
+    "rates": [
+      0,
+      20,
+      81,
+      10,
+      26
+    ]
+  },
+  {
+    "queries": 40,
+    "scanMs": 6.46,
+    "lookupMs": 3.57,
+    "indexKiB": 88,
+    "games": 1000,
+    "plies": 10204,
+    "parseMs": 140,
+    "mapMs": 68,
+    "nodes": 1166,
+    "shown": 430,
+    "filtersMs": 1.43,
+    "processHeapMiB": 38,
+    "rates": [
+      0,
+      189,
+      808,
+      88,
+      263
+    ]
+  },
+  {
+    "queries": 40,
+    "scanMs": 19.56,
+    "lookupMs": 14.34,
+    "indexKiB": 435,
+    "games": 5000,
+    "plies": 50630,
+    "parseMs": 440,
+    "mapMs": 90,
+    "nodes": 1591,
+    "shown": 430,
+    "filtersMs": 2.06,
+    "processHeapMiB": 66,
+    "rates": [
+      0,
+      234,
+      1000,
+      110,
+      326
+    ]
+  },
+  {
+    "queries": 40,
+    "scanMs": 48.63,
+    "lookupMs": 19.03,
+    "indexKiB": 872,
+    "games": 10000,
+    "plies": 101592,
+    "parseMs": 731,
+    "mapMs": 151,
+    "nodes": 1619,
+    "shown": 430,
+    "filtersMs": 1.5,
+    "processHeapMiB": 121,
+    "rates": [
+      0,
+      234,
+      1000,
+      110,
+      326
+    ]
+  }
+]
