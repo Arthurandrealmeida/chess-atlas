@@ -1,0 +1,6 @@
+src/core/book.json
+src/core/sample.json
+dist
+public
+pnpm-lock.yaml
+docs/capturas

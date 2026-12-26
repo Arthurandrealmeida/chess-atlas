@@ -1,0 +1,7 @@
+# Privacidade
+
+Dados de jogadores, partidas, exercícios e notas são armazenados no navegador deste dispositivo. Não há serviço de nuvem ou envio para modelos externos. A seleção de perfil é uma separação lógica, sem autenticação ou criptografia no aparelho. Outros usuários com acesso a esse perfil do navegador podem abrir os dados.
+
+O uso do PGN local dispensa uma conta. A opção Chess.com envia o identificador selecionado à API publicada somente após ação explícita. Ao abrir o histórico de partidas sincronizadas do Chess.com, o Atlas consulta o nome público de cada oponente visível para obter a foto. Em Adversários, o envio para buscar a foto ocorre quando você confirma o nome, mesmo se só tiver PGNs locais. A demonstração utiliza iniciais. O navegador solicita a imagem ao servidor do Chess.com. O cache de consultas de fotos fica em memória durante a sessão e a URL do perfil sincronizado fica no banco local. Sem conexão ou sem imagem, o Atlas mostra iniciais. Links para as partidas e documentação abrem sites externos. Os downloads de backup e PGN contêm dados pessoais. Guarde-os em local apropriado e não os versione. Se o diretório de download estiver sincronizado, valem as preferências do sistema.
+
+Para excluir um perfil, abra o avatar, escolha Backup e dados, faça um backup e use Apagar perfil. Isso não apaga arquivos já exportados. Limpar o armazenamento do navegador pode remover todos os perfis.

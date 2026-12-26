@@ -1,0 +1,33 @@
+node_modules/
+dist/
+public/engine/
+public/font/
+.test/
+*.local
+*.pgn
+*.csv
+*.log
+*.backup.json
+
+# Local data and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.sqlite*
+*.db
+*.har
+*.zip
+*.bak
+*.tsbuildinfo
+coverage/
+playwright-report/
+test-results/
+
+# Local notes and generated capture sets
+AGENTS.md
+PROGRESSO.md
+docs/capturas/*x*/
+docs/capturas/entrada.png

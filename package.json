@@ -1,0 +1,48 @@
+{
+  "name": "chess-atlas",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "assets": "node scripts/assets.mjs",
+    "dev": "node scripts/assets.mjs && vite --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src tests scripts vite.config.ts eslint.config.js",
+    "test": "vitest run",
+    "build": "node scripts/assets.mjs && tsc --noEmit && vite build && node scripts/cache.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "e2e": "node tests/upgrade.mjs && node tests/universe.mjs && node tests/flows.mjs && node tests/integration.mjs && node tests/mobile.mjs && node tests/browser.mjs",
+    "screens": "node tests/browser.mjs shots",
+    "scale": "tsx tests/scale.ts && tsx tests/performance.mjs",
+    "format": "prettier --write src tests scripts vite.config.ts eslint.config.js package.json tsconfig.json",
+    "format:check": "prettier --check src tests scripts vite.config.ts eslint.config.js package.json tsconfig.json",
+    "check": "pnpm format:check && pnpm lint && pnpm typecheck && pnpm test",
+    "test:loading": "tsx tests/loading.mjs",
+    "test:offline": "node tests/delivery.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "5.3.2",
+    "chessops": "0.15.2",
+    "dexie": "4.4.7",
+    "dexie-react-hooks": "4.4.0",
+    "lucide-react": "1.96.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "stockfish": "19.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "eslint": "10.17.0",
+    "playwright": "1.66.1",
+    "prettier": "3.10.3",
+    "tsx": "4.23.16",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
+  },
+  "description": "Estudo local de partidas de xadrez encerradas, com mapa de aberturas, análise e treino."
+}
